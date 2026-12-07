@@ -70,12 +70,12 @@ add_action( 'plugins_loaded', __NAMESPACE__ . '\updater' );
  */
 function updater() {
 	// Bail if plugin updater is not loaded.
-	if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v5\PucFactory' ) ) {
+	if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v6\PucFactory' ) ) {
 		return;
 	}
 
 	// Setup the updater.
-	$updater = \YahnisElsts\PluginUpdateChecker\v5\PucFactory::buildUpdateChecker( 'https://github.com/maithemewp/mai-arena-disqus/', __FILE__, 'mai-arena-disqus' );
+	$updater = \YahnisElsts\PluginUpdateChecker\v6\PucFactory::buildUpdateChecker( 'https://github.com/maithemewp/mai-arena-disqus/', __FILE__, 'mai-arena-disqus' );
 
 	// Maybe set github api token.
 	if ( defined( 'MAI_GITHUB_API_TOKEN' ) ) {
