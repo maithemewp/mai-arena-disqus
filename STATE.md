@@ -1,13 +1,13 @@
 # State
-Updated: 2026-12-08 by Claude (Opus 5.5)
+Updated: 2026-12-09 by Claude (Opus 5.5)
 
 ## Now
 
-No release has been tagged yet. 0.4.0 is in `CHANGES.md` as `(TBD)`: the `wp mai-arena-disqus preseed` command, updates from GitHub tags (PUC 6.0), and `Requires PHP: 8.1`. `develop` also carries the fleet "current and consistent" pass: the fleet exclusion list in `.distignore` and `.gitattributes`, PHPStan at level 5 with a day-one baseline (22 errors), `config.platform.php` pinned to 8.1, and `mai-sites.json` gitignored.
+0.4.0 is the first tagged release (tag `0.4.0`): the `wp mai-arena-disqus preseed` command, updates from GitHub tags (PUC 6.0), `Requires PHP: 8.1`, and the fleet pass (exclusion list, PHPStan level 5 with a 22-error baseline, platform pinned to 8.1). Earlier copies have no updater, so 0.4.0 went to its one active site by hand. Smoke-tested on a local copy before release: the Disqus config on a post page was byte-identical to 0.3.0, and `preseed --dry-run` counted posts and failed cleanly when the API was unreachable.
 
 ## Next
 
-- First release (0.4.0) from the Group B walk in the fleet plan, when Mike approves it.
+- One production site has an inactive copy with the `Requires Plugins` header removed by hand, because that site dropped Disqus. Leave it alone; deleting it is Mike's call.
 
 ## Blocked / waiting on
 
