@@ -7,7 +7,8 @@ Updated: 2026-12-09 by Claude (Opus 5.5)
 
 ## Next
 
-- Mike: the plugin should be active wherever it exists, and deleted wherever it is inactive. Two production sites hold inactive copies; delete commands were handed to Mike on 2026-12-09. Confirm with `mai-sites plugins list arena`.
+- Mike: the plugin should be active wherever it exists, and deleted wherever it is inactive. On 2026-12-09 the two production sites that dropped Disqus had the plugin deleted and the Disqus plugins uninstalled, settings included. One wants no comments; the other moved to native WordPress comments for recipe ratings.
+- 0.4.0 push to the five active sites is handed to Mike; confirm with `mai-sites plugins list arena`.
 
 ## Blocked / waiting on
 
