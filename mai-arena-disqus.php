@@ -18,6 +18,16 @@ namespace Mai\Arena\Disqus;
 // Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) exit;
 
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.1',
+		'Mai Arena Disqus'
+	)
+) {
+	return;
+}
+
 // Include vendor libraries.
 require_once __DIR__ . '/vendor/autoload.php';
 
