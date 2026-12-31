@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.1 (TBD)
+## 0.4.1 (12/30/26)
 * Fixed: On PHP older than 8.1 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
 
 ## 0.4.0 (12/9/26)

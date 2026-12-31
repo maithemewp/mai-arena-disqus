@@ -4,7 +4,7 @@
  * Plugin Name:      Mai Arena Disqus
  * Plugin URI:       https://bizbudding.com
  * Description:      Enables Disqus compatibility for sites imported from Arena's Tempest CMS.
- * Version:          0.4.0
+ * Version:          0.4.1
  * Requires PHP:     8.1
  * Tested up to:     7.2
  * Requires Plugins: disqus-conditional-load
